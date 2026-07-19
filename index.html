@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple ATM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="atm-shell">
+    <div class="atm-screen">
+      <div class="atm-header">
+        <div class="atm-brand">Simple ATM</div>
+        <div class="atm-subtitle">Secure Banking Simulator</div>
+      </div>
+
+      <div id="welcomeSection" class="section active">
+        <div class="section-title">Welcome to Simple ATM</div>
+        <div class="section-text">Please enter your PIN to continue.</div>
+        <div class="field-group">
+          <label for="pinInput">PIN</label>
+          <input type="password" id="pinInput" placeholder="Enter 4-digit PIN" maxlength="6" />
+          <div id="pinError" class="message error-message"></div>
+        </div>
+        <button class="primary-btn" onclick="loginATM()">Login</button>
+      </div>
+
+      <div id="menuSection" class="section">
+        <div class="section-title">ATM Menu</div>
+        <button class="menu-btn" onclick="showSection('depositSection')">Deposit</button>
+        <button class="menu-btn" onclick="showSection('withdrawSection')">Withdraw</button>
+        <button class="menu-btn" onclick="showSection('balanceSection')">Check Balance</button>
+        <button class="secondary-btn" onclick="logoutATM()">Exit</button>
+      </div>
+
+      <div id="depositSection" class="section">
+        <div class="section-title">Deposit Funds</div>
+        <div class="field-group">
+          <label for="depositInput">Enter Deposit Amount</label>
+          <input type="text" id="depositInput" placeholder="Rs. 1000" />
+          <div id="depositMessage" class="message"></div>
+        </div>
+        <button class="primary-btn" onclick="depositAmount()">Deposit</button>
+        <button class="back-btn" onclick="showSection('menuSection')">Back to Menu</button>
+      </div>
+
+      <div id="withdrawSection" class="section">
+        <div class="section-title">Withdraw Funds</div>
+        <div class="field-group">
+          <label for="withdrawInput">Enter Withdrawal Amount</label>
+          <input type="text" id="withdrawInput" placeholder="Rs. 500" />
+          <div id="withdrawMessage" class="message"></div>
+        </div>
+        <button class="primary-btn" onclick="withdrawAmount()">Withdraw</button>
+        <button class="back-btn" onclick="showSection('menuSection')">Back to Menu</button>
+      </div>
+
+      <div id="balanceSection" class="section">
+        <div class="section-title">Current Balance</div>
+        <div class="balance-card">
+          <div class="balance-label">Available Balance</div>
+          <div id="balanceValue" class="balance-value">Rs. 0</div>
+        </div>
+        <button class="back-btn" onclick="showSection('menuSection')">Back to Menu</button>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

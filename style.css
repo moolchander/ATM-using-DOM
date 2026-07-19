@@ -1,0 +1,170 @@
+﻿body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f3f8ff 0%, #eef4fb 100%);
+  color: #1d3042;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.atm-shell {
+  width: min(420px, 95%);
+  background: #ffffff;
+  border-radius: 28px;
+  box-shadow: 0 22px 60px rgba(34, 72, 125, 0.16);
+  overflow: hidden;
+}
+
+.atm-screen {
+  padding: 32px 28px 36px;
+}
+
+.atm-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.atm-brand {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #0d2d66;
+}
+
+.atm-subtitle {
+  margin-top: 8px;
+  color: #4f627c;
+  font-size: 0.95rem;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #122341;
+}
+
+.section-text {
+  margin-bottom: 22px;
+  line-height: 1.6;
+  color: #5c6a80;
+}
+
+.field-group {
+  margin-bottom: 22px;
+}
+
+.field-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.field-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d7e1ef;
+  border-radius: 16px;
+  font-size: 1rem;
+  color: #1c2a43;
+  background: #f8fbff;
+  transition: border-color 0.2s ease;
+}
+
+.field-group input:focus {
+  outline: none;
+  border-color: #4b8cf5;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-btn {
+  background: #1c6df5;
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(28, 109, 245, 0.18);
+}
+
+.secondary-btn,
+.back-btn {
+  margin-top: 12px;
+  background: #eef4ff;
+  color: #1d2f5d;
+}
+
+.menu-btn {
+  background: #eef4ff;
+  color: #1d2f5d;
+  margin-bottom: 12px;
+}
+
+.message {
+  margin-top: 10px;
+  min-height: 20px;
+  font-size: 0.95rem;
+}
+
+.error-message {
+  color: #d63649;
+}
+
+.success-message {
+  color: #1e8e46;
+}
+
+.balance-card {
+  background: #f4f8ff;
+  border: 1px solid #dce7fb;
+  border-radius: 20px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.balance-label {
+  color: #5d6f8c;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.balance-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #173875;
+}
+
+@media (max-width: 420px) {
+  .atm-screen {
+    padding: 24px 20px 28px;
+  }
+
+  .atm-brand {
+    font-size: 1.3rem;
+  }
+
+  button {
+    padding: 13px 14px;
+  }
+}
